@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local secrets / tokens
+.env
+.env.*
+*.pem
+
+# Large / regenerable artefacts (optional keep of metrics & figures is intentional)
+# Keep outputs/ so markers can inspect results without re-running Chronos.
+# Ignore only heavy model caches if added later:
+outputs/model_objects/*.pkl
+outputs/model_objects/*.joblib
+
+# Hugging Face / torch caches if created inside the project
+.cache/
+huggingface/

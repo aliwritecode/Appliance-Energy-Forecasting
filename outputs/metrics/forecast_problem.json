@@ -1,0 +1,19 @@
+{
+  "target": "Appliances",
+  "frequency": "hourly mean of 10-minute samples",
+  "horizon_hours": 24,
+  "test_days_held_out": 14,
+  "train_start": "2016-01-11 17:00:00",
+  "train_end": "2016-05-13 18:00:00",
+  "eval_start": "2016-05-13 19:00:00",
+  "eval_end": "2016-05-14 18:00:00",
+  "n_train": 2954,
+  "n_eval": 24,
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "MASE",
+    "Bias"
+  ],
+  "notes": "The last 14 days are held out of model fitting. All models are scored on the first 24 hours of that hold-out, which is a genuine 24-hour forecast from the origin at train_end."
+}

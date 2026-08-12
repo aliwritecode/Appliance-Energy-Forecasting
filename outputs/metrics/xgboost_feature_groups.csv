@@ -1,0 +1,6 @@
+feature_group,n_features
+lags_only,8
+lags_rolling,18
+lags_rolling_time,25
+lags_rolling_time_weather,33
+all_features,49

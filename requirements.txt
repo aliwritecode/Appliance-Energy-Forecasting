@@ -1,0 +1,13 @@
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+statsmodels>=0.14
+xgboost>=2.0
+scipy>=1.12
+joblib>=1.4
+tqdm>=4.66
+torch>=2.2
+chronos-forecasting>=2.0
+pytest>=8.0
